@@ -40,11 +40,11 @@ Lauri Piirainen
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-* [Profiili 1 - Ossi Opiskelija] (Asiakas-1)
-* [Profiili 2 - Antero Ahertaja] (Asiakas-2)
-* [Profiili 3 - Harri Hakkeri] (Asiakas-3)
-* [Profiili 4 - Heidi Hyötyjä] (Asiakas-4)
-* [Profiili 5 - Tiina Tosikko] (Asiakas-5)
+* [Profiili 1 - Ossi Opiskelija] (OssiOpiskelija)
+* [Profiili 2 - Antero Ahertaja] (AnteroAhertaja)
+* [Profiili 3 - Harri Hakkeri] (HarriHakkeri)
+* [Profiili 4 - Heidi Hyötyjä] (HeidiHyötyjä)
+* [Profiili 5 - Tiina Tosikko] (TiinaTosikko)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
