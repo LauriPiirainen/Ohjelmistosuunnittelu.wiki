@@ -34,11 +34,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Petteri Tilaaja
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-Taneli toimittaja
+Lauri Piirainen
 
 ## Asiakastarina
 
