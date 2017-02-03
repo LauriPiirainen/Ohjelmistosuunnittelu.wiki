@@ -42,6 +42,9 @@ Lauri Piirainen
 
 * [Profiili 1 - Ossi Opiskelija] (Asiakas-1)
 * [Profiili 2 - Antero Ahertaja] (Asiakas-2)
+* [Profiili 3 - Harri Hakkeri] (Asiakas-3)
+* [Profiili 4 - Heidi Hyötyjä] (Asiakas-4)
+* [Profiili 5 - Tiina Tosikko] (Asiakas-5)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
