@@ -30,11 +30,11 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Karo Saharinen
+* Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-Lauri Piirainen
+* Lauri Piirainen
 
 ## Asiakastarina
 
