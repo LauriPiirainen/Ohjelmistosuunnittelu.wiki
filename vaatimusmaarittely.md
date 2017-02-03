@@ -24,7 +24,9 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 
 ### Palvelukuvaus
 
-
+* Palvelu tluee Jamk:in käyttöön ja sen tarkoituksena on helpottaa opinnäytetyön arvointiprosessia.
+* Arvointiprosessi voisi toimia kätevästi sähköisessä muodossa ja se ottaisi huomioon käyttäjien eri arvomaailmat.
+** Esimerkiksi yksityishenkilön yksityisyydensuoja, vapaa lähdekoodi yms.
 
 ### Vaatimusmäärittelytyön tilaaja
 
