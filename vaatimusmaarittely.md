@@ -55,7 +55,7 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://imgur.com/a/d0MUy)
+![](https://i.imgur.com/rHK3eyT.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
