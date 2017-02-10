@@ -55,7 +55,7 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 
 ## Asiakaspolku (Customer Journey)
 
-![](https://github.com/LauriPiirainen/Ohjelmistosuunnittelu/blob/master/asiakaspolku.xml)
+![](http://imgur.com/a/d0MUy)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
