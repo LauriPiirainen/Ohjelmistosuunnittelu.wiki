@@ -55,7 +55,7 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://student.labranet.jamk.fi/~K8344/asiakaspolku.xml)
+![](http://student.labranet.jamk.fi/~K8344/asiakaspolku.jpg)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
