@@ -35,7 +35,7 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 ### Vaatimusmäärittelyn toimittaja
 
-* Opiskelija Lauri Piirainen, JAMK ja kyberturvallisuus
+* Opiskelija Lauri Piirainen, JAMK, kyberturvallisuus
 
 ## Asiakastarina
 
