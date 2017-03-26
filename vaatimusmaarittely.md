@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistavat projektiin. On hyvä tietää, että otimme huomioon monia asiakasmalleja ja sovelsimme tehtävänomaiseen tarkoitukseen.
+Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointityökalun vaatimukset. Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistavat projektiin. Työ on tarkoitettu JAMK:in opinnäyttetöitä ajatellen.
 
 
 ### Palvelukuvaus
@@ -27,17 +27,20 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 * Palvelu tluee Jamk:in käyttöön ja sen tarkoituksena on helpottaa opinnäytetyön arvointiprosessia.
 * Arvointiprosessi voisi toimia kätevästi sähköisessä muodossa ja se ottaisi huomioon käyttäjien eri arvomaailmat.
 * Esimerkiksi yksityishenkilön yksityisyydensuoja, vapaa lähdekoodi yms.
+* Palvelua käytetään selaimen kautta ja arviointi on mahdollista suorittaa ilman rekisteröitymistä
 
 ### Vaatimusmäärittelytyön tilaaja
 
-* Karo Saharinen
+* JAMK:in Lehtori Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-* Lauri Piirainen
+* Opiskelija Lauri Piirainen, JAMK ja kyberturvallisuus
 
 ## Asiakastarina
 
+* Opiskelijan palautettua opinnäytetyö ja koulutusvastaavan tarkastettua tämä, lähetetään kaikille arviointiin kuuluville osapuolille henkilökohtainen koodi, jolla pääsee arvioimaan työn.
+* Arvioija antaa koodin koodikenttään jolloin hän pääsee arvioimaan työtä. Arvioinnin pystyy tarvittaessa jättämään kesken sillä tieto tallentuu automaattisesti. 
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
@@ -80,13 +83,14 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Työtä ei voi palauttaa ilman tunnistautumista |
+| REQ002 | Koulutusvastaavan täytyy tunnistautua palveluun |
+| REQ003 | Kielen valitseminen (Suomi, Englanti) täytyy olla mahdollista |
+| REQ004 | Arviointi pitää pystyä keskeyttämään ja jatkamaan siitä, mihin jäätiin | 
+| REQ005 | Arviointi pitää pystyä suorittamaan rekistöröitymättä palveluun |
+| REQ006 | Arvioijan täytyy saada ilmoitus, kun arviointi on valmis |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -95,61 +99,48 @@ Tehtävänä on määrittää tuotteen vaatimukset ja mahdolliset lähestymistav
 ### Suorituskyky? (Performance)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ00x | Täytyy toimi myös joillain vanhemman mallin selaimilla |
+| REQ00x | Pitää toimia suuresta viivestä huolimatta |
 
 ### Luotettavuus?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ00x | Opiskelijan ja koulutusvastaavan:n täytyy tunnistaututa JAMK:in tunnusten kautta palveluun | 
+| REQ00x | Muu mahdollinen tunnistautuminen varmennettava sähköposti koodin kautta | 
 
 
 ### Tietoturva?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ00x | Salattua yhteys pakollinen |
+| REQ00x | Datan hajottaminen eri servereille? |
+| REQ00x | Varmuuskopiointi |
 
 ### Käytettävyys
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ00x | Ei mainoksia tai muita ylimääräisiä "bannereita" |
+| REQ00x | Selkeä ulkoasu, helppo suorittaa myös tietokonetta vähemmän käyttävälle |
+
 
 
 ## Palvelu MockUp-prototyyppi
 
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
