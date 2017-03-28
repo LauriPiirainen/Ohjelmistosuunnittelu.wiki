@@ -105,7 +105,7 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Salattua yhteys pakollinen |
+| REQ00x | Salattuyhteys pakollinen |
 | REQ00x | Datan hajottaminen eri servereille? |
 | REQ00x | Varmuuskopiointi |
 
