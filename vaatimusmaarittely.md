@@ -122,7 +122,7 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 ## Palvelu MockUp-prototyyppi
 
 
-![](http://imgur.com/a/GZUaA)
+![](http://i.imgur.com/iM0PXQv.jpg)
 ![Linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9mZmhEaVVUaGhGeVNBc21tMHZBbERtN3hsV3Z5UkFjNQ==)
 
 
