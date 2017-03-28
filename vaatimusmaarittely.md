@@ -123,6 +123,7 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 
 ![](http://i.imgur.com/iM0PXQv.jpg)
+
 ![Linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9mZmhEaVVUaGhGeVNBc21tMHZBbERtN3hsV3Z5UkFjNQ==)
 
 
