@@ -8,14 +8,14 @@
 * [Sidosryhmäkuva](vaatimusmaarittely#sidosryhmäkuva-stakeholder-map)
 * [Asiakaspolku](vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](vaatimusmaarittely#yleiset-käyttötapaukset-general-use-cases)
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Yleiset toiminnalliset vaatimukset](vaatimusmaarittely#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](vaatimusmaarittely#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](vaatimusmaarittely#tärkeimmät-tunnistetut-ominaisuudet-features)
+* [Julkaisun suunnitelma](vaatimusmaarittely#julkaisun-suunnitelma)
+* [Palvelun/ohjelmiston arkkitehtuuri](vaatimusmaarittely#palvelunohjelmiston-arkkitehtuuri)
+* [Testaus ja laadunvarmistus](vaatimusmaarittely#testauksen-vaatimukset-testing-requirements)
+* [Lähteet](vaatimusmaarittely#dokumentit-standardit-ja-lähteet)
 
 ## Johdatus
 
