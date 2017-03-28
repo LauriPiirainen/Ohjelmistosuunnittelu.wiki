@@ -7,6 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](vaatimusmaarittely#sidosryhmät-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](vaatimusmaarittely#sidosryhmäkuva-stakeholder-map)
 * [Asiakaspolku](vaatimusmaarittely#asiakaspolku-customer-journey)
+* [Touchpoint]()
 * [Yleinen käyttötapaus](vaatimusmaarittely#yleiset-käyttötapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](vaatimusmaarittely#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](vaatimusmaarittely#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
@@ -59,6 +60,11 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 ## Asiakaspolku (Customer Journey)
 
 ![](https://i.imgur.com/rHK3eyT.png)
+
+
+## Touchpoint (touchpoint)
+
+![](http://i.imgur.com/UNwqntB.png)
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
