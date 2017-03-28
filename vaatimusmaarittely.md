@@ -45,11 +45,11 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-* [Profiili 1 - Ossi Opiskelija] (OssiOpiskelija)
-* [Profiili 2 - Antero Ahertaja] (AnteroAhertaja)
-* [Profiili 3 - Harri Hakkeri] (HarriHakkeri)
-* [Profiili 4 - Heidi Hyötyjä] (HeidiHyötyjä)
-* [Profiili 5 - Tiina Tosikko] (TiinaTosikko)
+* [Profiili 1 - Ossi Opiskelija](OssiOpiskelija)
+* [Profiili 2 - Antero Ahertaja](AnteroAhertaja)
+* [Profiili 3 - Harri Hakkeri](HarriHakkeri)
+* [Profiili 4 - Heidi Hyötyjä](HeidiHyötyjä)
+* [Profiili 5 - Tiina Tosikko](TiinaTosikko)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
