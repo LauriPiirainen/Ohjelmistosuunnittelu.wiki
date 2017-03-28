@@ -1,4 +1,4 @@
-#Tiina Tosikko
+# Tiina Tosikko
 ![](https://i.imgur.com/wEOOom9.png)
 
 * Tiina on 29-vuotias restonomi-opiskelija
