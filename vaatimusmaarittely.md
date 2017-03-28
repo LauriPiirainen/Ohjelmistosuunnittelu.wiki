@@ -122,8 +122,8 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 ## Palvelu MockUp-prototyyppi
 
 
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![](http://imgur.com/a/GZUaA)
+![Linkki prototyyppiin](https://www.fluidui.com/editor/live/livePreview/cF9mZmhEaVVUaGhGeVNBc21tMHZBbERtN3hsV3Z5UkFjNQ==)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
