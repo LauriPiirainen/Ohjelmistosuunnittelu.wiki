@@ -18,7 +18,7 @@ Käyttäjä pystyy Keskeyttämaan arvioinnin
 
 ### Esitiedot/ehdot
 
-* Järjestelmän etusivulta pääsee kirjautumaan järjestelmään annetulla tunnuksella, jotka on tullut sähköpostiin. Järjestelmään pystyy myös antamaan nimen, joka helpottaa myöhempää tunnistamista(ei ole pakollinen).Tunnistautumisen jälkeen järjestelmä avaa arviointilomakkeen databasesta. Jos käyttäjä haluaa keskeyttää arvioinnin ja jatkaa sitä myöhemmin, tulee sen olla mahdollista.
+* Järjestelmän etusivulta pääsee kirjautumaan järjestelmään annetulla tunnuksella, jotka on tullut sähköpostiin. Järjestelmään pystyy myös antamaan nimen, joka helpottaa myöhempää tunnistamista(ei ole pakollinen). Tunnistautumisen jälkeen järjestelmä avaa arviointilomakkeen Tietokannasta. Jos käyttäjä haluaa keskeyttää arvioinnin ja jatkaa sitä myöhemmin, tulee sen olla mahdollista.
 
 ### Käyttötapauksen kuvaus
 
