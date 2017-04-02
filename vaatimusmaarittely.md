@@ -14,8 +14,6 @@
 * [Palvelu MockUp](vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](vaatimusmaarittely#tärkeimmät-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](vaatimusmaarittely#julkaisun-suunnitelma)
-* [Palvelun/ohjelmiston arkkitehtuuri](vaatimusmaarittely#palvelunohjelmiston-arkkitehtuuri)
-* [Testaus ja laadunvarmistus](vaatimusmaarittely#testauksen-vaatimukset-testing-requirements)
 * [Lähteet](vaatimusmaarittely#dokumentit-standardit-ja-lähteet)
 
 ## Johdatus
