@@ -32,7 +32,6 @@ Jos arviointia ei ole suoritettu loppuun tettyyn p채iv채m채채r채채n menness채 l�
 | Testi |
 |:-:|
 | [Testitapaus - 1](MTestitapaus1)|
-| [Testitapaus - 2](MTestitapaus2)|
 
 ### Aikataulu
 
