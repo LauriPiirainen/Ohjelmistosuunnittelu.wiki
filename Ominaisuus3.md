@@ -27,6 +27,12 @@ Kun arviointilomake on tehty avautuu näkymä, jossa arvionti lähetetään tiet
 
 * käyttäjä voi lähettää arviointilomakkeen vain kerran.
 
+### Ominaisuuuteen liittyävät testitapaukset
+
+| Testi |
+|:-:|
+| [Testitapaus - 3](LTestitapaus3) |
+
 ### Aikataulu
 
 | Status | |
