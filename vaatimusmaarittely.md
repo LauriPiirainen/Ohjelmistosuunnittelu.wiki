@@ -69,6 +69,9 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+![](http://i.imgur.com/pLKKPDQ.png)
+![](http://i.imgur.com/TiiyyX8.png)
+
 * [Tunnuksen luominen](Tunnuksenluonti)
 * [Arvioinnin keskeyttäminen](Arvoinninkeskeytys)
 
