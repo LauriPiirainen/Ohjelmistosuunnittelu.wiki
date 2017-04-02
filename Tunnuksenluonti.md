@@ -9,7 +9,7 @@ Käyttäjä pystyy kirjautumaan palveluun saamallaan tunnuksella ja nimellään
 * 01.04.2017 / V 1.01.1
 * Prosessi: Järjestelmään kirjautuminen
 
-### Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolit Roolin oikeudet
+### Käyttäjäroolit
 
 * Arvioinnin suorittaja: Luku- ja kirjoitusoikeudet
 * pääkäyttäjä: Kaikki oikeudet
