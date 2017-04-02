@@ -1,7 +1,7 @@
-#Käyttäjätunnuksen luonti
+# Käyttäjätunnuksen luonti
 Käyttäjä pystyy kirjautumaan palveluun saamallaan tunnuksella ja nimellään
 
-#Kuva
+# Kuva
 ![](http://i.imgur.com/5x0JcsR.png)
 
-###Laatija Lauri Piirainen
+### Laatija Lauri Piirainen
