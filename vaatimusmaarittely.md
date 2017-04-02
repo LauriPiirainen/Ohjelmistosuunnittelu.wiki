@@ -137,9 +137,9 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 | Ominaisuus |
 | :-: |
-| [Ominaisuus 1](Ominaisuus1) | | |
-| [Ominaisuus 2](Ominaisuus2) | | |
-| [Ominaisuus 3](Ominaisuus3) | | |
+| [Ominaisuus 1 - Arvioinnin keskeyttäminen](Ominaisuus1) | | |
+| [Ominaisuus 2 - Muistutusviesti](Ominaisuus2) | | |
+| [Ominaisuus 3 - Arviointilomakkeen lähetys](Ominaisuus3) | | |
 
 
 
