@@ -28,3 +28,7 @@ Käyttäjä voi halutessaan keskeyttää arviointiprosessin ja jatkaa sitä myö
 * Sähköpostiosoite ei ole pakollinen tieto.
 
 ### Aikataulu
+
+| Status | |
+|:-:|:-:|
+| Hyväksytty | 02.04.2017 |
