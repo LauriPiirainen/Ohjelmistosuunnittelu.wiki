@@ -88,26 +88,22 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
 ### Suorituskyky? (Performance)
-
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ00x | Täytyy toimi myös joillain vanhemman mallin selaimilla |
 | REQ00x | Pitää toimia suuresta viivestä huolimatta |
+| REQ00x | Järjestelmä ei saa kuormittua liikaa |
 
 ### Luotettavuus?
-
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ00x | Opiskelijan ja koulutusvastaavan:n täytyy tunnistaututa JAMK:in tunnusten kautta palveluun | 
 | REQ00x | Muu mahdollinen tunnistautuminen varmennettava sähköposti koodin kautta | 
 
-
 ### Tietoturva?
-
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
@@ -117,12 +113,10 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 ### Käytettävyys
 
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ00x | Ei mainoksia tai muita ylimääräisiä "bannereita" |
 | REQ00x | Selkeä ulkoasu, helppo suorittaa myös tietokonetta vähemmän käyttävälle |
-
 
 
 ## Palvelu MockUp-prototyyppi
