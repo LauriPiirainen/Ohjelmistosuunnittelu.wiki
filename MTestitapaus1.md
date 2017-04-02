@@ -9,15 +9,15 @@
 
 versio 0.1 - 28.04.2017 - Larzi - testitapaus luotu
 
-## Testitapauksen kuvaus
+### Testitapauksen kuvaus
 
 Pyritään testaamaan, että muistutus ominaisuus toimii. Muistutuksen pitäisi tulla sähköpostiin viikon päästä arvioinnin keskeyttämisestä
 
-## Alkutilanne (Pre-state):
+### Alkutilanne (Pre-state):
 
 * Valmiina tulee olla arviointipohja ja tunnus palveluun
 
-## Testiaskeleet (Test Steps)
+### Testiaskeleet (Test Steps)
 
 Askel ja odotettu tulos
 
@@ -28,11 +28,11 @@ Askel ja odotettu tulos
     5. Odota yksi viikko
     6. tarkista antamasi sähköposti
 
-## Huomioitava testin aikana
+### Huomioitava testin aikana
 
 * Sähköposti on syötettävä oikein
 
-## Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 *   PASS: testi hyväksytty
 *   FAIL:
