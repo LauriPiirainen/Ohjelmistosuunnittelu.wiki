@@ -23,7 +23,7 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 ### Palvelukuvaus
 
-* Palvelu tluee Jamk:in käyttöön ja sen tarkoituksena on helpottaa opinnäytetyön arvointiprosessia.
+* Palvelu tulee Jamk:in käyttöön ja sen tarkoituksena on helpottaa opinnäytetyön arvointiprosessia.
 * Arvointiprosessi voisi toimia kätevästi sähköisessä muodossa ja se ottaisi huomioon käyttäjien eri arvomaailmat.
 * Esimerkiksi yksityishenkilön yksityisyydensuoja, vapaa lähdekoodi yms.
 * Palvelua käytetään selaimen kautta ja arviointi on mahdollista suorittaa ilman rekisteröitymistä
