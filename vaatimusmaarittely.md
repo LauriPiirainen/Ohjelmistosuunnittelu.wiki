@@ -69,7 +69,8 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
+* [Tunnuksen luominen](Tunnuksenluonti)
+* [Arvioinnin keskeyttäminen](Arvoinninkeskeytys)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
