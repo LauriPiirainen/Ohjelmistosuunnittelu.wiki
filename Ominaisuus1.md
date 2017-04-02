@@ -27,6 +27,12 @@ Käyttäjä voi halutessaan keskeyttää arviointiprosessin ja jatkaa sitä myö
 
 * Sähköpostiosoite ei ole pakollinen tieto.
 
+### Ominaisuuuteen liittyävät testitapaukset
+
+| Status |
+|:-:|
+| [Testitapaus - 2](Ktestitapaus2) |
+
 ### Aikataulu
 
 | Status | |
