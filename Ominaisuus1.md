@@ -1,4 +1,4 @@
-# Ominaisuus
+# Ominaisuus 1 - Arvioinnin keskeyttäminen
 * Ominaisuuden status (Hyväksytty)
 * Ominaisuuden vastuuhenkilö: Lauri Piirainen
 
