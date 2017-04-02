@@ -27,6 +27,13 @@ Jos arviointia ei ole suoritettu loppuun tettyyn päivämäärään mennessä l�
 
 * Sähköpostiviesti tulee lähettää käyttäjän antamaan sähköpostiin.
 
+### Ominaisuuuteen liittyävät testitapaukset
+
+| Testi |
+|:-:|
+| [Testitapaus - 1](MTestitapaus1)|
+| [Testitapaus - 2](MTestitapaus2)|
+
 ### Aikataulu
 
 | Status | |
