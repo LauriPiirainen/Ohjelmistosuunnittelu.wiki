@@ -25,3 +25,14 @@ Käyttäjä pystyy kirjautumaan palveluun saamallaan tunnuksella ja nimellään
 * 3. Lomake avautuu käyttäjälle.
 * 4. Käyttäjä lähettää arviointilomakkeen "lähetä" painikkeella.
 * 5. Järjestelmä tallentaa lähetetyn arviointilomakkeen tietokantaan.
+
+### Poikkeukset
+
+* Käyttäjä haluaa keskeyttää arviointiprosessin, joten hän painaa "keskeytä" painiketta ja arviointipohja tallentuu tietokantaan, mutta sitä ei merkata valmiiksi vaan se jää "kesken" olevaan tilaan.
+
+### Lopputulos
+
+Käyttäjä saa tehtyä arvioinnin ja arviointilomake tallentuu tietokantaan.
+
+v1. Käyttäjän pitää pystyä keskeyttämään palvelu.
+v2. Käyttäjän pitää pystyä jatkamaan arviointia myöhemmin.
