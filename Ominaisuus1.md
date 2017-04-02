@@ -29,7 +29,7 @@ Käyttäjä voi halutessaan keskeyttää arviointiprosessin ja jatkaa sitä myö
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Status |
+| Testi |
 |:-:|
 | [Testitapaus - 2](Ktestitapaus2) |
 
