@@ -154,8 +154,6 @@ Tämän vaatimusmäärittely käsittää sähköisen opinnäytetyön arviointity
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+
 
 
